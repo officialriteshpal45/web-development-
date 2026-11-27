@@ -1,0 +1,16 @@
+/* 
+Code Author : Ritesh Pal 
+CSS stands for Cascading Style Sheets
+HTML creates the structure of the page, while CSS adds styling to that structure
+*/
+/*
+ Understanding CSS Basics
+ CSS Rule Structure
+ A CSS rule consists of three parts
+ */
+/* Selector : selector means perform any operation in using in selector
+
+*/
+selector {
+    property: value;
+}
