@@ -11,12 +11,8 @@ HTML creates the structure of the page, while CSS adds styling to that structure
 /* Selector : selector means perform any operation in using in selector
 
 */
-selector {
-    property: value;
-}
-.Box1{
-    height : 100px;
-    width : 100px;
-    color : red;
-    border-color : 5px ;
+ .button {
+            background-color: blue;
+            color: white;
+       
 }
